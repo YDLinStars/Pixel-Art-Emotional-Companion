@@ -1,11 +1,50 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# 像素级心灵慰藉小宠物 (Pixel-Art Emotional Companion)
 
-  <h1>Built with AI Studio</h2>
+## 项目简介
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+**“在这个快节奏的世界里，给你留一个温柔的角落。”**
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+这是一个面向青年与大学生的**移动端 3D 情绪陪伴空间**。在这里，用户可以进入一个宁静的 3D 像素小世界，与一只懂你的“情绪动物”进行轻量互动。它不说教、不评判，只是静静地陪伴，记录你的心情，并随着你的情绪变化而改变环境氛围。
 
-</div>
+我们利用 **WebGL (Three.js)** 构建沉浸式的视觉体验，并结合 **Google Gemini API** 赋予宠物“同理心”，让它能听懂你的碎碎念，并给出温暖的反馈。
+
+## 核心功能
+
+1.  **3D 沉浸式陪伴**:
+    *   一个可拖动、旋转视角的 3D 像素房间。
+    *   主角是一只可爱的体素猫咪（Voxel Cat），拥有呼吸动画和情绪反馈。
+2.  **情绪感知与反馈**:
+    *   **文字倾诉**: 输入你此刻的想法，AI 会分析你的情绪（开心、焦虑、疲惫等）。
+    *   **环境响应**: 场景的光照、色调会根据识别到的情绪自动切换（例如：疲惫时灯光变暗，开心时阳光明媚）。
+    *   **暖心回应**: 宠物会给出一句简短而治愈的回复。
+3.  **轻量化互动**:
+    *   **抚摸 (Pet)**: 给予触觉反馈，安抚情绪。
+    *   **喂食 (Feed)**: 建立情感连接。
+    *   **玩耍 (Play)**: 提升活力。
+    *   **晚安 (Goodnight)**: 一键切换**黑夜模式**，月亮升起，灯光亮起，适合睡前放松。
+4.  **AI 魔法造物 (Magic Generation)**:
+    *   上传一张图片，利用 AI 视觉能力将其转化为 3D 体素模型，替换场景中的宠物，让你的陪伴独一无二。
+
+## 技术栈
+
+*   **前端框架**: React 18, TypeScript
+*   **3D 引擎**: Three.js (@react-three/fiber 的原生实现版)
+*   **AI 模型**: Google Gemini 3 Flash (用于文本情感分析与图像转 3D 数据)
+*   **样式**: Tailwind CSS
+*   **构建工具**: Vite
+
+## 设计理念
+
+*   **Low Poly / Voxel Art**: 采用体素风格，既复古又具现代感，降低认知负载，营造轻松氛围。
+*   **非侵入式 UI**: 界面极简，大面积留白，让用户专注于场景本身。
+*   **慢节奏**: 没有排行榜，没有任务压力，一切只为“陪伴”。
+
+## 未来展望
+
+*   更多场景解锁（孤岛、宇宙飞船）。
+*   支持更多种类的宠物与互动道具。
+*   引入环境白噪音（雨声、柴火声）。
+
+---
+*Created for the Google Gemini Developer Competition.*
